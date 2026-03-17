@@ -1,0 +1,7 @@
+.robot-message {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 10px;
+    padding: 1rem;
+}
