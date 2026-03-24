@@ -6,6 +6,8 @@ O sistema permite que usuários enviem mensagens e recebam respostas automática
 
 O projeto foi desenvolvido como prática de lógica de chatbot e organização de aplicações React baseadas em componentes.
 
+Link do Site: https://chatbot-pizzaria-olive.vercel.app/
+
 ---
 
 ## Objetivo do Projeto
