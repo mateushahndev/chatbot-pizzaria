@@ -134,7 +134,7 @@ A lógica foi adaptada e modificada para:
 Clone o repositório:
 
 ```
-git clone https://github.com/seu-usuario/chatbot-pizzaria.git
+git clone https://github.com/mateushahndev/chatbot-pizzaria.git
 ```
 
 Acesse a pasta do projeto:
